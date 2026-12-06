@@ -1,4 +1,4 @@
-#Sun Dec 06 18:07:35 MSK 2026
+#Sun Dec 06 19:55:36 MSK 2026
 base.0=C\:\\Users\\kwert\\AndroidStudioProjects\\second_tour_android_individual\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=C\:\\Users\\kwert\\AndroidStudioProjects\\second_tour_android_individual\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.10=C\:\\Users\\kwert\\AndroidStudioProjects\\second_tour_android_individual\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
