@@ -23,7 +23,7 @@ class DemoPassRepository(private val timeProvider: TimeProvider) : PassRepositor
             id = 17,
             qrCode = "PASS-004347",
             validFrom = now.minusHours(2),
-            validTo = now.plusHours(6),
+            validTo = now.plusHours(6).plusDays(5),
             maxEntries = 2,
             revokedAt = null,
             visitor = Visitor(42, "Иванов Иван Иванович", "ООО «НТО»"),
