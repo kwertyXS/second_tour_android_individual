@@ -1,5 +1,6 @@
 package ru.nto.guestmanagement.mobile.task.a2
 import android.content.Context
+import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -43,14 +44,15 @@ fun status2Color(context: Context, status : PassStatus) : Color {
 fun PassAccessPanel(data: PassData, timeProvider: TimeProvider, modifier: Modifier = Modifier) {
     val status = calculatePassStatus(data.pass, data.scans, timeProvider.now())
     val context = LocalContext.current
-    Text(
-        text = status2Text(status),
-        modifier = Modifier.testTag("pass_status").statusColor(status2Color(context, status))
-    )
-    if (status == PassStatus.ACTIVE)
-        PassQr(data.pass.qrCode)
-    else
-        Text(text = "QR-код недоступен", modifier = Modifier.testTag("pass_qr_hidden"))
+    Column(modifier = modifier) {
+        Text(
+            text = status2Text(status),
+            modifier = Modifier.testTag("pass_status").statusColor(status2Color(context, status))
+        )
+        if (status == PassStatus.ACTIVE)
+            PassQr(data.pass.qrCode)
+        else
+            Text(text = "QR-код недоступен", modifier = Modifier.testTag("pass_qr_hidden"))
 
-
+    }
 }
