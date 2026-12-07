@@ -26,7 +26,7 @@ fun PassLoadControls(
         if (state is PassScreenState.Content){
             Button(onClick = onRefresh, enabled = !state.isRefreshing, modifier = Modifier.testTag("pass_refresh")) { Text("Обновить") }
             if (state.isOffline and !state.isRefreshing)
-                Text(text = "Нет связи")
+                Text(text = "Нет связи", modifier = Modifier.testTag("pass_offline"))
         }
 
     }
